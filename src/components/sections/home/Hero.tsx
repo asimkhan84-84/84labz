@@ -44,7 +44,7 @@ export default function Hero() {
           variants={fadeUp}
           className="max-w-xl text-balance font-body text-base leading-relaxed text-ink-muted sm:text-lg"
         >
-          84labz designs and ships production-grade AI agents, automation, and products for teams
+          eighty4labs designs and ships production-grade AI agents, automation, and products for teams
           who need them working — not just working in a demo.
         </motion.p>
 

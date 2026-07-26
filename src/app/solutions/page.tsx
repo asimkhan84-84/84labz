@@ -8,9 +8,9 @@ import { getIcon } from '@/lib/icons';
 import { SOLUTIONS } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Solutions — 84labz',
+  title: 'Solutions — eighty4labs',
   description:
-    'AI agents, workflow automation, custom LLM integrations, AI-powered products, and data & analytics — built by 84labz for production.',
+    'AI agents, workflow automation, custom LLM integrations, AI-powered products, and data & analytics — built by eighty4labs for production.',
 };
 
 export default function SolutionsPage() {

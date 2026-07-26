@@ -5,8 +5,8 @@ const INFO_ITEMS = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'hello@84labz.com',
-    href: 'mailto:hello@84labz.com',
+    value: 'hello@eighty4labs.com',
+    href: 'mailto:hello@eighty4labs.com',
   },
   {
     icon: MapPin,
@@ -21,9 +21,9 @@ const INFO_ITEMS = [
 ];
 
 const SOCIALS = [
-  { icon: Twitter, href: 'https://x.com/84labz', label: 'X (Twitter)' },
-  { icon: Linkedin, href: 'https://linkedin.com/company/84labz', label: 'LinkedIn' },
-  { icon: Github, href: 'https://github.com/84labz', label: 'GitHub' },
+  { icon: Twitter, href: 'https://x.com/eighty4labs', label: 'X (Twitter)' },
+  { icon: Linkedin, href: 'https://linkedin.com/company/eighty4labs', label: 'LinkedIn' },
+  { icon: Github, href: 'https://github.com/eighty4labs', label: 'GitHub' },
 ];
 
 export default function ContactInfo() {

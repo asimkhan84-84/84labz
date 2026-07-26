@@ -9,23 +9,23 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        canvas: '#08080B',
+        canvas: '#F8FAFC',
         surface: {
-          DEFAULT: '#101014',
-          alt: '#16161C',
+          DEFAULT: '#FFFFFF',
+          alt: '#F3F4F6',
         },
         border: {
-          DEFAULT: 'rgba(255,255,255,0.08)',
-          hover: 'rgba(255,255,255,0.16)',
+          DEFAULT: 'rgba(15,23,42,0.06)',
+          hover: 'rgba(15,23,42,0.12)',
         },
         ink: {
-          DEFAULT: '#F5F5F7',
-          muted: '#9098A6',
-          faint: '#5B616D',
+          DEFAULT: '#0F1724',
+          muted: '#475569',
+          faint: '#64748B',
         },
         accent: {
-          violet: '#6E56CF',
-          cyan: '#22D3EE',
+          violet: '#7C3AED',
+          cyan: '#06B6D4',
         },
       },
       fontFamily: {
@@ -35,17 +35,17 @@ const config: Config = {
       },
       backgroundImage: {
         'grid-pattern':
-          'linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px)',
+          'linear-gradient(rgba(15,23,42,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(15,23,42,0.03) 1px, transparent 1px)',
         'dot-pattern':
-          'radial-gradient(rgba(255,255,255,0.14) 1px, transparent 1px)',
-        'brand-gradient': 'linear-gradient(90deg, #6E56CF 0%, #22D3EE 100%)',
+          'radial-gradient(rgba(15,23,42,0.06) 1px, transparent 1px)',
+        'brand-gradient': 'linear-gradient(90deg, #7C3AED 0%, #06B6D4 100%)',
         'brand-gradient-diagonal':
-          'linear-gradient(135deg, #6E56CF 0%, #22D3EE 100%)',
+          'linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)',
       },
       boxShadow: {
-        glow: '0 0 60px -10px rgba(110, 86, 207, 0.35)',
-        'glow-cyan': '0 0 60px -10px rgba(34, 211, 238, 0.3)',
-        card: '0 4px 24px -8px rgba(0,0,0,0.4)',
+        glow: '0 6px 30px -8px rgba(124, 58, 237, 0.12)',
+        'glow-cyan': '0 6px 30px -8px rgba(6, 182, 212, 0.08)',
+        card: '0 8px 30px -12px rgba(2,6,23,0.06)',
       },
       animation: {
         'spin-slow': 'spin 30s linear infinite',

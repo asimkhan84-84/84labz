@@ -11,7 +11,7 @@ export default function Logo({ className = '' }: { className?: string }) {
         <span className="relative font-mono text-[11px] font-semibold text-white">84</span>
       </span>
       <span>
-        84labz
+        eighty4labs
       </span>
     </Link>
   );

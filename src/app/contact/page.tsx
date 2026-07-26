@@ -6,9 +6,9 @@ import ContactInfo from '@/components/sections/contact/ContactInfo';
 import FAQ from '@/components/sections/contact/FAQ';
 
 export const metadata: Metadata = {
-  title: 'Contact — 84labz',
+  title: 'Contact — eighty4labs',
   description:
-    'Tell 84labz what you\'re trying to solve. We\'ll tell you honestly whether AI is the right tool, and how fast we can ship it.',
+    'Tell eighty4labs what you\'re trying to solve. We\'ll tell you honestly whether AI is the right tool, and how fast we can ship it.',
 };
 
 export default function ContactPage() {

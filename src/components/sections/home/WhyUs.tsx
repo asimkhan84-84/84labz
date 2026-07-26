@@ -9,7 +9,7 @@ export default function WhyUs() {
     <section className="px-4 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="Why 84labz"
+          eyebrow="Why eighty4labs"
           eyebrowIcon={Award}
           title="Built for teams who need it to work"
           description="Plenty of shops can talk about AI. Fewer can ship it into a system your team relies on every day."

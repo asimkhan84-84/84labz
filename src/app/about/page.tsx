@@ -9,16 +9,16 @@ import CTABand from '@/components/sections/CTABand';
 import { ABOUT_STATS } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'About — 84labz',
+  title: 'About — eighty4labs',
   description:
-    'A lab that ships real AI products, not hype. Learn about the team, values, and approach behind 84labz.',
+    'A lab that ships real AI products, not hype. Learn about the team, values, and approach behind eighty4labs.',
 };
 
 export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About 84labz"
+        eyebrow="About eighty4labs"
         eyebrowIcon={Building2}
         title="Our mission is simple: make AI actually work for you"
         description="We exist to close the gap between what AI can do and what actually ships. No hype, no vaporware — systems your team can rely on."

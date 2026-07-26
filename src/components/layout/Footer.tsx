@@ -4,9 +4,9 @@ import Logo from '@/components/ui/Logo';
 import { FOOTER_LINKS } from '@/lib/content';
 
 const SOCIALS = [
-  { icon: Twitter, href: 'https://x.com/84labz', label: 'X (Twitter)' },
-  { icon: Linkedin, href: 'https://linkedin.com/company/84labz', label: 'LinkedIn' },
-  { icon: Github, href: 'https://github.com/84labz', label: 'GitHub' },
+  { icon: Twitter, href: 'https://x.com/eighty4labs', label: 'X (Twitter)' },
+  { icon: Linkedin, href: 'https://linkedin.com/company/eighty4labs', label: 'LinkedIn' },
+  { icon: Github, href: 'https://github.com/eighty4labs', label: 'GitHub' },
 ];
 
 function FooterColumn({
@@ -67,13 +67,13 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col-reverse items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
-          <p className="font-mono text-xs text-ink-faint">© 2026 84labz. Engineered with AI.</p>
+          <p className="font-mono text-xs text-ink-faint">© 2026 eighty4labs. Engineered with AI.</p>
           <a
-            href="mailto:hello@84labz.com"
+            href="mailto:hello@eighty4labs.com"
             className="flex items-center gap-2 font-mono text-xs text-ink-muted transition-colors hover:text-ink focus-ring"
           >
             <Mail size={13} />
-            hello@84labz.com
+            hello@eighty4labs.com
           </a>
         </div>
       </div>

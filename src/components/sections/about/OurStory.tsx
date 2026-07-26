@@ -20,7 +20,7 @@ export default function OurStory() {
         <div className="flex flex-col gap-6">
           <Reveal delay={0.1}>
             <p className="text-base leading-relaxed text-ink-muted">
-              84labz started in 2021 because we kept seeing the same pattern: teams excited about AI,
+              eighty4labs started in 2021 because we kept seeing the same pattern: teams excited about AI,
               a slide deck full of promise, and then nothing that actually shipped. Pilots stalled in
               procurement. Prototypes never made it past a demo. The gap wasn&apos;t ambition — it was
               engineering.
