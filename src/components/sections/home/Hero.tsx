@@ -34,7 +34,7 @@ export default function Hero() {
           className="text-balance font-heading text-[clamp(2.4rem,7vw,5rem)] font-semibold leading-[1.04] tracking-tight text-ink"
         >
           AI that ships real{' '}
-          <span className="text-gradient">results</span>, not just demos.
+          <span className="text-accent-violet">results</span>, not just demos.
         </motion.h1>
 
         <motion.p

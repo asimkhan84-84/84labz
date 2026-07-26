@@ -56,7 +56,7 @@ export default function Navbar() {
               >
                 {link.label}
                 {isActive ? (
-                  <span className="absolute -bottom-1 left-0 h-px w-full bg-brand-gradient" />
+                  <span className="absolute -bottom-1 left-0 h-px w-full bg-accent-violet" />
                 ) : null}
               </Link>
             );
