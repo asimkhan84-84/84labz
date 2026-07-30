@@ -1,22 +1,37 @@
-import Hero from '@/components/sections/home/Hero';
-import StatsRow from '@/components/sections/StatsRow';
-import Features from '@/components/sections/home/Features';
-import Process from '@/components/sections/home/Process';
-import SolutionsPreview from '@/components/sections/home/SolutionsPreview';
-import WhyUs from '@/components/sections/home/WhyUs';
-import CTABand from '@/components/sections/CTABand';
-import { HOME_STATS } from '@/lib/content';
+import type { Metadata } from 'next';
+import HomePage from '@/components/home/HomePage';
 
-export default function HomePage() {
-  return (
-    <>
-      <Hero />
-      <StatsRow stats={HOME_STATS} />
-      <Features />
-      <Process />
-      <SolutionsPreview />
-      <WhyUs />
-      <CTABand />
-    </>
-  );
+export const metadata: Metadata = {
+  title: 'Eighty4Labs | Building the Digital Workforce of Tomorrow',
+  description:
+    'Eighty4Labs is building an AI Employee Engine that enables humans and AI Employees to collaborate as trusted Digital Workforces under human-defined authority.',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'Eighty4Labs | Building the Digital Workforce of Tomorrow',
+    description:
+      'Discover the vision for trusted Digital Workforces where humans and AI Employees collaborate under human-defined authority.',
+    url: '/',
+    images: [
+      {
+        url: '/og-home.png',
+        width: 1200,
+        height: 630,
+        alt: 'Eighty4Labs — Building the Digital Workforce of Tomorrow',
+      },
+    ],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Eighty4Labs | Building the Digital Workforce of Tomorrow',
+    description:
+      'Building an AI Employee Engine for trusted, human-led Digital Workforces.',
+    images: ['/og-home.png'],
+  },
+};
+
+export default function Page() {
+  return <HomePage />;
 }

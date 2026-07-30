@@ -7,6 +7,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 import { ButtonLink } from '@/components/ui/Button';
+import Container from '@/components/ui/Container';
 import { NAV_LINKS } from '@/lib/content';
 
 export default function Navbar() {
@@ -15,15 +16,13 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    const onScroll = () => setScrolled(window.scrollY > 12);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+  useEffect(() => setOpen(false), [pathname]);
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
@@ -33,78 +32,89 @@ export default function Navbar() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 w-full px-4 pt-4 sm:px-6">
-      <div
-        className={`mx-auto flex max-w-6xl items-center justify-between rounded-2xl border px-4 py-3 transition-all duration-300 sm:px-5 ${
-          scrolled
-            ? 'glass border-border shadow-card'
-            : 'border-transparent bg-transparent'
-        }`}
-      >
+    <header
+      className={`sticky top-0 z-50 w-full border-b transition-[background-color,border-color,backdrop-filter,box-shadow] duration-500 ease-premium ${
+        scrolled
+          ? 'border-border bg-white/[0.9] shadow-soft backdrop-blur-2xl'
+          : 'border-transparent bg-transparent'
+      }`}
+    >
+      <Container className="flex h-[76px] items-center justify-between lg:h-[88px]">
         <Logo />
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-10 md:flex" aria-label="Primary navigation">
           {NAV_LINKS.map((link) => {
             const isActive = pathname === link.href;
             return (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`relative font-body text-sm transition-colors duration-200 focus-ring ${
-                  isActive ? 'text-ink' : 'text-ink-muted hover:text-ink'
+                aria-current={isActive ? 'page' : undefined}
+                className={`relative py-2 font-body text-sm font-medium transition-colors duration-300 focus-ring ${
+                  isActive ? 'text-accent' : 'text-ink-muted hover:text-accent'
                 }`}
               >
                 {link.label}
-                {isActive ? (
-                  <span className="absolute -bottom-1 left-0 h-px w-full bg-accent-violet" />
-                ) : null}
+                <span
+                  className={`absolute bottom-0 left-1/2 h-px w-5 -translate-x-1/2 bg-accent transition-[transform,opacity] duration-300 ease-premium ${
+                    isActive ? 'scale-x-100 opacity-100' : 'scale-x-0 opacity-0'
+                  }`}
+                />
               </Link>
             );
           })}
         </nav>
 
         <div className="hidden md:block">
-          <ButtonLink href="/contact" className="!px-5 !py-2.5 !text-[13px]">
-            Get Started
+          <ButtonLink href="/#vision" className="min-h-11 px-5 py-2.5" icon={null}>
+            Explore Vision
           </ButtonLink>
         </div>
 
         <button
           type="button"
-          onClick={() => setOpen((v) => !v)}
+          onClick={() => setOpen((value) => !value)}
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
-          className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-ink focus-ring md:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-xl border border-border bg-white text-ink transition-colors hover:border-accent/35 hover:bg-surface-soft focus-ring md:hidden"
         >
-          {open ? <X size={18} /> : <Menu size={18} />}
+          {open ? <X size={19} /> : <Menu size={19} />}
         </button>
-      </div>
+      </Container>
 
       <AnimatePresence>
         {open ? (
           <motion.div
-            initial={{ opacity: 0, y: -8 }}
+            initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.2, ease: 'easeOut' }}
-            className="glass mx-auto mt-2 flex max-w-6xl flex-col gap-1 rounded-2xl border border-border p-4 shadow-card md:hidden"
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            className="absolute inset-x-0 top-full border-b border-border bg-white/[0.98] shadow-medium backdrop-blur-2xl md:hidden"
           >
-            {NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`rounded-lg px-4 py-3 font-body text-sm transition-colors focus-ring ${
-                  pathname === link.href
-                    ? 'bg-surface-alt text-ink'
-                    : 'text-ink-muted hover:bg-surface-alt hover:text-ink'
-                }`}
+            <Container className="flex min-h-[calc(100vh-5rem)] flex-col py-8">
+              <nav className="flex flex-col" aria-label="Mobile navigation">
+                {NAV_LINKS.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    className={`border-b border-border py-5 font-heading text-2xl font-semibold tracking-tight transition-colors focus-ring ${
+                      pathname === link.href ? 'text-accent' : 'text-ink hover:text-accent'
+                    }`}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </nav>
+              <ButtonLink
+                href="/#vision"
+                className="mt-auto w-full"
+                icon={null}
+                onClick={() => setOpen(false)}
               >
-                {link.label}
-              </Link>
-            ))}
-            <ButtonLink href="/contact" className="mt-2 w-full justify-center">
-              Get Started
-            </ButtonLink>
+                Explore Vision
+              </ButtonLink>
+            </Container>
           </motion.div>
         ) : null}
       </AnimatePresence>

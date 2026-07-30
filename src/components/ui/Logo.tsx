@@ -1,17 +1,35 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
-export default function Logo({ className = '' }: { className?: string }) {
+export default function Logo({
+  className = '',
+  variant = 'primary',
+}: {
+  className?: string;
+  variant?: 'primary' | 'white' | 'navy';
+}) {
   return (
     <Link
       href="/"
-      className={`group inline-flex items-center gap-2.5 font-heading text-lg font-semibold tracking-tight text-ink focus-ring ${className}`}
+      aria-label="Eighty4Labs home"
+      className={`inline-flex items-center gap-3 font-heading text-[19px] font-bold tracking-[-0.045em] text-ink focus-ring ${className}`}
     >
-      <span className="relative flex h-7 w-7 items-center justify-center rounded-lg bg-accent-violet shadow-glow">
-        <span className="absolute inset-0 rounded-lg bg-accent-violet opacity-0 blur-md transition-opacity duration-300 group-hover:opacity-70" />
-        <span className="relative font-mono text-[11px] font-semibold text-white">84</span>
-      </span>
+      <Image
+        src={
+          variant === 'white'
+            ? '/logo-symbol-white.svg'
+            : variant === 'navy'
+              ? '/logo-symbol-navy.svg'
+              : '/logo-symbol-primary.svg'
+        }
+        alt=""
+        width={40}
+        height={40}
+        priority
+        className="h-9 w-9 object-contain"
+      />
       <span>
-        eighty4labs
+        Eighty4<span className="font-medium tracking-[-0.03em]">Labs</span>
       </span>
     </Link>
   );

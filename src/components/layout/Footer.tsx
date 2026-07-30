@@ -1,82 +1,72 @@
 import Link from 'next/link';
-import { Github, Linkedin, Twitter, Mail } from 'lucide-react';
+import { Github, Linkedin, Twitter } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
+import Container from '@/components/ui/Container';
 import { FOOTER_LINKS } from '@/lib/content';
 
 const SOCIALS = [
-  { icon: Twitter, href: 'https://x.com/eighty4labs', label: 'X (Twitter)' },
-  { icon: Linkedin, href: 'https://linkedin.com/company/eighty4labs', label: 'LinkedIn' },
-  { icon: Github, href: 'https://github.com/eighty4labs', label: 'GitHub' },
+  { icon: Twitter, label: 'X' },
+  { icon: Linkedin, label: 'LinkedIn' },
+  { icon: Github, label: 'GitHub' },
 ];
-
-function FooterColumn({
-  title,
-  links,
-}: {
-  title: string;
-  links: { label: string; href: string }[];
-}) {
-  return (
-    <div className="flex flex-col gap-3">
-      <h3 className="font-mono text-xs uppercase tracking-[0.16em] text-ink-faint">{title}</h3>
-      <ul className="flex flex-col gap-2.5">
-        {links.map((link) => (
-          <li key={link.href}>
-            <Link
-              href={link.href}
-              className="font-body text-sm text-ink-muted transition-colors hover:text-ink focus-ring"
-            >
-              {link.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-border">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <div className="grid grid-cols-2 gap-10 sm:grid-cols-4">
-          <div className="col-span-2 flex flex-col gap-4 sm:col-span-1">
-            <Logo />
-            <p className="max-w-[22ch] font-body text-sm leading-relaxed text-ink-muted">
-              AI solutions, engineered for production.
+    <footer className="border-t border-border-inverse bg-surface-dark text-ink-inverse">
+      <Container className="py-16 sm:py-20 lg:py-24">
+        <div className="grid gap-14 md:grid-cols-[1.55fr_0.8fr_0.8fr] lg:gap-20">
+          <div>
+            <Logo className="text-ink-inverse" variant="white" />
+            <p className="mt-6 max-w-sm text-sm leading-7 text-ink-inverseMuted">
+              Building the future of AI Employees and intelligent digital workforces.
             </p>
-            <div className="flex items-center gap-2 pt-2">
-              {SOCIALS.map(({ icon: Icon, href, label }) => (
-                <a
-                  key={label}
-                  href={href}
-                  aria-label={label}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-ink-muted transition-all hover:border-border-hover hover:text-ink focus-ring"
+          </div>
+
+          <div>
+            <p className="eyebrow !text-[11px] !text-ink-inverseFaint">Navigation</p>
+            <ul className="mt-6 space-y-4">
+              {FOOTER_LINKS.navigation.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="inline-flex min-h-6 items-center text-sm text-ink-inverseMuted transition-colors duration-300 hover:text-accent-secondaryHover focus-ring"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  href="/privacy"
+                  className="inline-flex min-h-6 items-center text-sm text-ink-inverseMuted transition-colors duration-300 hover:text-accent-secondaryHover focus-ring"
                 >
-                  <Icon size={15} />
-                </a>
+                  Privacy
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p className="eyebrow !text-[11px] !text-ink-inverseFaint">Connect</p>
+            <div className="mt-6 flex gap-2.5">
+              {SOCIALS.map(({ icon: Icon, label }) => (
+                <span
+                  key={label}
+                  aria-label={`${label} placeholder`}
+                  role="img"
+                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-border-inverse text-ink-inverseMuted transition-colors duration-300 hover:border-accent-secondaryHover hover:text-accent-secondaryHover"
+                >
+                  <Icon size={16} strokeWidth={1.7} />
+                </span>
               ))}
             </div>
           </div>
-
-          <FooterColumn title="Pages" links={FOOTER_LINKS.pages} />
-          <FooterColumn title="Solutions" links={FOOTER_LINKS.solutions} />
-          <FooterColumn title="Company" links={FOOTER_LINKS.company} />
         </div>
 
-        <div className="mt-14 flex flex-col-reverse items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
-          <p className="font-mono text-xs text-ink-faint">© 2026 eighty4labs. Engineered with AI.</p>
-          <a
-            href="mailto:hello@eighty4labs.com"
-            className="flex items-center gap-2 font-mono text-xs text-ink-muted transition-colors hover:text-ink focus-ring"
-          >
-            <Mail size={13} />
-            hello@eighty4labs.com
-          </a>
+        <div className="mt-16 border-t border-border-inverse pt-8 text-xs tracking-[0.02em] text-ink-inverseFaint">
+          © 2026 Eighty4Labs. All rights reserved.
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }

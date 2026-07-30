@@ -1,37 +1,37 @@
 import type { Metadata } from 'next';
-import { Building2 } from 'lucide-react';
-import PageHero from '@/components/sections/PageHero';
-import OurStory from '@/components/sections/about/OurStory';
-import Values from '@/components/sections/about/Values';
-import Approach from '@/components/sections/about/Approach';
-import StatsRow from '@/components/sections/StatsRow';
-import CTABand from '@/components/sections/CTABand';
-import { ABOUT_STATS } from '@/lib/content';
+import AboutPage from '@/components/about/AboutPage';
 
 export const metadata: Metadata = {
-  title: 'About — eighty4labs',
+  title: 'About Eighty4Labs | Building Trusted Human–AI Organizations',
   description:
-    'A lab that ships real AI products, not hype. Learn about the team, values, and approach behind eighty4labs.',
+    'Learn why Eighty4Labs is exploring an AI Employee Engine that enables responsible Digital Workforces where humans and AI Employees collaborate under human-defined authority.',
+  alternates: {
+    canonical: '/about',
+  },
+  openGraph: {
+    title: 'About Eighty4Labs | Building Trusted Human–AI Organizations',
+    description:
+      'Why Eighty4Labs is exploring responsible, human-led organizations strengthened by AI Employees.',
+    url: '/about',
+    images: [
+      {
+        url: '/og-about.png',
+        width: 1200,
+        height: 630,
+        alt: 'About Eighty4Labs and trusted human–AI organizations',
+      },
+    ],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'About Eighty4Labs | Building Trusted Human–AI Organizations',
+    description:
+      'Exploring trusted Digital Workforces where humans remain responsible for critical decisions.',
+    images: ['/og-about.png'],
+  },
 };
 
-export default function AboutPage() {
-  return (
-    <>
-      <PageHero
-        eyebrow="About eighty4labs"
-        eyebrowIcon={Building2}
-        title="Our mission is simple: make AI actually work for you"
-        description="We exist to close the gap between what AI can do and what actually ships. No hype, no vaporware — systems your team can rely on."
-      />
-
-      <OurStory />
-      <Values />
-      <Approach />
-      <StatsRow stats={ABOUT_STATS} />
-      <CTABand
-        title="Want to work with us?"
-        description="We're a small team that takes on a limited number of engagements at a time — reach out to see if we're a fit."
-      />
-    </>
-  );
+export default function Page() {
+  return <AboutPage />;
 }

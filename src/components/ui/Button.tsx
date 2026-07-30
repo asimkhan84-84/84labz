@@ -15,14 +15,14 @@ interface BaseProps {
 }
 
 const base =
-  'group relative inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-medium font-body transition-all duration-200 focus-ring whitespace-nowrap';
+  'group relative inline-flex min-h-12 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-xl px-6 py-3 font-body text-sm font-semibold transition-[background-color,border-color,color,box-shadow,transform] duration-300 ease-premium focus-ring disabled:pointer-events-none disabled:opacity-50';
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-accent-violet text-white shadow-glow hover:shadow-glow hover:scale-[1.02] active:scale-[0.98]',
+    'bg-accent text-white shadow-[0_10px_28px_-18px_rgba(53,106,230,0.65)] hover:-translate-y-px hover:bg-accent-hover hover:shadow-[0_14px_34px_-20px_rgba(53,106,230,0.75)] active:translate-y-0',
   secondary:
-    'border border-border bg-surface/60 text-ink hover:border-border-hover hover:bg-surface-alt hover:scale-[1.02] active:scale-[0.98]',
-  ghost: 'text-ink-muted hover:text-ink',
+    'border border-border-strong bg-white text-ink hover:-translate-y-px hover:border-accent/35 hover:bg-surface-soft active:translate-y-0',
+  ghost: 'text-ink hover:bg-surface-soft hover:text-accent',
 };
 
 function Content({
@@ -38,7 +38,8 @@ function Content({
       {Icon ? (
         <Icon
           size={16}
-          className="transition-transform duration-200 group-hover:translate-x-0.5"
+          strokeWidth={1.8}
+          className="transition-transform duration-300 ease-premium group-hover:translate-x-0.5"
         />
       ) : null}
     </>
