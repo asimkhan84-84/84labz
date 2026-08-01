@@ -1,11 +1,9 @@
 export const CONTACT_INTERESTS = [
   'General Inquiry',
-  'Product Vision',
-  'Partnership',
-  'Research Collaboration',
-  'Investment',
-  'Career Interest',
-  'Media Inquiry',
+  'AI Solutions',
+  'Digital Transformation',
+  'Strategic Partnership',
+  'Enterprise Innovation',
 ] as const;
 
 // Confirm these details with the company before launch.

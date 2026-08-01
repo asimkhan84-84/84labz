@@ -18,7 +18,7 @@ export default function Footer() {
           <div>
             <Logo className="text-ink-inverse" variant="white" />
             <p className="mt-6 max-w-sm text-sm leading-7 text-ink-inverseMuted">
-              Building the future of AI Employees and intelligent digital workforces.
+              Building responsible AI solutions for faster, smarter software delivery.
             </p>
           </div>
 

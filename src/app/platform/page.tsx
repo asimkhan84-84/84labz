@@ -2,32 +2,32 @@ import type { Metadata } from 'next';
 import PlatformPage from '@/components/platform/PlatformPage';
 
 export const metadata: Metadata = {
-  title: 'Platform | Eighty4Labs AI Employee Engine',
+  title: 'Solutions | AI-Powered Software Delivery',
   description:
-    'Explore the Eighty4Labs AI Employee Engine—a conceptual platform for creating responsible AI Employees with memory, authority, collaboration, organizational context, and human governance.',
+    'Explore Eighty4Labs solutions for intelligent automation, better collaboration, and faster software delivery.',
   alternates: {
     canonical: '/platform',
   },
   openGraph: {
-    title: 'Platform | Eighty4Labs AI Employee Engine',
+    title: 'Solutions | AI-Powered Software Delivery',
     description:
-      'Explore a conceptual organizational layer for responsible AI Employees and human-led Digital Workforces.',
+      'Practical AI that reduces manual work and helps software teams deliver with greater speed and consistency.',
     url: '/platform',
     images: [
       {
         url: '/og-platform.png',
         width: 1200,
         height: 630,
-        alt: 'Eighty4Labs AI Employee Engine platform',
+        alt: 'Eighty4Labs AI-powered software delivery solutions',
       },
     ],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Platform | Eighty4Labs AI Employee Engine',
+    title: 'Solutions | AI-Powered Software Delivery',
     description:
-      'A conceptual platform for responsible AI Employees with memory, authority, collaboration, and human governance.',
+      'Intelligent automation for faster, more consistent software delivery.',
     images: ['/og-platform.png'],
   },
 };

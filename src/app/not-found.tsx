@@ -14,9 +14,9 @@ export default function NotFound() {
       <Container className="relative text-center">
         <Waypoints size={28} className="mx-auto text-accent" strokeWidth={1.4} />
         <p className="eyebrow mt-7">404 · Page not found</p>
-        <h1 className="display-title mt-6">Lost in the Digital Workforce?</h1>
+        <h1 className="display-title mt-6">This page could not be found</h1>
         <p className="body-large mx-auto mt-7 max-w-xl">
-          The page you requested is not part of this organizational map.
+          The page may have moved, or the address may be incorrect.
         </p>
         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
           <ButtonLink href="/" className="w-full sm:w-auto" icon={null}>

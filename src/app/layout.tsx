@@ -21,9 +21,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Eighty4Labs — AI Employees & Digital Workforces',
+  title: 'Eighty4Labs — AI-Powered Software Delivery',
   description:
-    'Eighty4Labs builds the future of AI Employees and enterprise digital workforces.',
+    'Eighty4Labs builds responsible AI solutions for faster, smarter software delivery.',
   metadataBase: new URL(SITE_CONFIG.url),
   alternates: {
     canonical: '/',
@@ -44,16 +44,16 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
   },
   openGraph: {
-    title: 'Eighty4Labs — AI Employees & Digital Workforces',
-    description: 'The future of work is a workforce of people and intelligent systems.',
+    title: 'Eighty4Labs — AI-Powered Software Delivery',
+    description: 'Responsible AI that reduces repetitive work and helps software teams deliver faster.',
     siteName: 'Eighty4Labs',
     url: '/',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Eighty4Labs — AI Employees & Digital Workforces',
-    description: 'Building the future of intelligent work.',
+    title: 'Eighty4Labs — AI-Powered Software Delivery',
+    description: 'Building a smarter, more efficient future for software delivery.',
   },
 };
 

@@ -4,14 +4,14 @@ import ContactPage from '@/components/contact/ContactPage';
 export const metadata: Metadata = {
   title: 'Contact Eighty4Labs | Start a Conversation',
   description:
-    'Contact Eighty4Labs to discuss AI Employees, Digital Workforces, partnerships, research, investment, careers, or the future of responsible human–AI collaboration.',
+    'Contact Eighty4Labs to discuss AI solutions, digital transformation, strategic partnerships, and enterprise innovation.',
   alternates: {
     canonical: '/contact',
   },
   openGraph: {
     title: 'Contact Eighty4Labs | Start a Conversation',
     description:
-      'Start a thoughtful conversation about responsible AI Employees and Digital Workforces.',
+      'Start a thoughtful conversation about responsible AI and smarter software delivery.',
     url: '/contact',
     images: [
       {

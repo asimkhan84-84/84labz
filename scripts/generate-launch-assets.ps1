@@ -67,7 +67,7 @@ function New-OgImage {
 
   $subFont = New-Object System.Drawing.Font('Arial', 18, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)
   $subBrush = New-Object System.Drawing.SolidBrush($muted)
-  $graphics.DrawString('AI Employees. Human-defined authority. Trusted Digital Workforces.', $subFont, $subBrush, 72, 414)
+  $graphics.DrawString('Responsible AI. Less manual work. Faster software delivery.', $subFont, $subBrush, 72, 414)
 
   $centerX = 930
   $centerY = 315
@@ -78,7 +78,7 @@ function New-OgImage {
   $engineFormat.Alignment = [System.Drawing.StringAlignment]::Center
   $engineFormat.LineAlignment = [System.Drawing.StringAlignment]::Center
   $engineRect = New-Object System.Drawing.RectangleF(([float]($centerX - 55)), ([float]($centerY - 55)), 110, 110)
-  $graphics.DrawString("AI Employee`nEngine", $engineFont, $brandBrush, $engineRect, $engineFormat)
+  $graphics.DrawString("Human + AI`nPartnership", $engineFont, $brandBrush, $engineRect, $engineFormat)
 
   $nodes = @(@(800, 170), @(1055, 178), @(790, 448), @(1068, 440), @(1120, 308))
   foreach ($node in $nodes) {
@@ -121,7 +121,7 @@ $faviconStream.Dispose()
 $faviconIcon.Dispose()
 $faviconBitmap.Dispose()
 
-New-OgImage 'og-home.png' 'Human-AI Collaboration' 'Building the Digital Workforce' 'of Tomorrow'
-New-OgImage 'og-platform.png' 'AI Employee Engine' 'The intelligence layer behind' 'Digital Workforces'
-New-OgImage 'og-about.png' 'About Eighty4Labs' 'Building AI that understands' 'how organizations work'
+New-OgImage 'og-home.png' 'AI-Powered Software Delivery' 'Build software faster' 'with responsible AI'
+New-OgImage 'og-platform.png' 'Eighty4Labs Solutions' 'Smarter software delivery' 'from idea to execution'
+New-OgImage 'og-about.png' 'About Eighty4Labs' 'Practical AI for' 'better software delivery'
 New-OgImage 'og-contact.png' 'Contact Eighty4Labs' "Let's explore the future" 'of work together'

@@ -1,6 +1,6 @@
 # Eighty4Labs Brand Website
 
-Production-ready company showcase website for Eighty4Labs and its vision for AI Employees and responsible Digital Workforces.
+Production-ready company showcase website for Eighty4Labs and its responsible AI solutions for software delivery.
 
 The visual system uses a premium light palette: cloud canvas (`#F7F9FC`), white surfaces,
 deep navy text (`#14213D`), intelligence blue (`#356AE6`), and collaboration teal (`#26A69A`).
@@ -19,7 +19,7 @@ All interface colors are exposed as semantic Tailwind tokens.
 ## Routes
 
 - `/` — Home
-- `/platform` — AI Employee Engine and platform vision
+- `/platform` — AI-powered software delivery solutions
 - `/about` — Company purpose, philosophy, and direction
 - `/contact` — Validated contact form and inquiry information
 - `/privacy` — Privacy Policy pending final legal review
